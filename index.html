@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gnapika's Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .hero {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #8fbbe4, #d5914c);
+      animation: bgmove 10s infinite alternate;
+      text-shadow: 1px 1px 2px #ce3535;
+      text-align: center;
+      flex-direction: column;
+    }
+    .hero img {
+      max-width: 180px;
+      height: auto;
+      border-radius: 50%;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      margin-bottom: 20px;
+    }
+    @keyframes bgmove {
+      0% { background-position: left; }
+      100% { background-position: right; }
+    }
+    .content-background {
+      background: linear-gradient(to bottom right, #fdf3e7, #f8e8d4);
+    }
+    .footer {
+      background-color: #343a40;
+      color: rgb(97, 188, 112);
+      padding: 20px;
+      text-align: center;
+    }
+    .btn-resume {
+      margin-top: 20px;
+    }
+    .card:hover {
+      transform: scale(1.03);
+      transition: all 0.3s ease-in-out;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.6s ease;
+    }
+    .fade-in.show {
+      opacity: 1;
+      transform: none;
+    }
+    #scrollBtn {
+      bottom: 30px;
+      right: 30px;
+      display: none;
+      z-index: 1000;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Scroll to Top Button -->
+<button onclick="scrollToTop()" id="scrollBtn" class="btn btn-dark position-fixed">↑</button>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Gnapika</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="navbarNav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <img src="Gnapika_portfolio_image.jpeg" alt="Gnapika" class="rounded-circle shadow mb-3 animate__animated animate__zoomIn">
+  <h1 class="animate__animated animate__fadeInDown">Hello, I'm <strong>Gnapika Bai Mahendrakar</strong></h1>
+  <p class="lead animate__animated animate__fadeInUp">Backend Developer</p>
+  <a href="Gnapika_resume_exp_finale.pdf" class="btn btn-primary btn-resume animate__animated animate__fadeInUp" download>Download Resume</a>
+</section>
+
+<!-- Wrapped sections from About to Footer in a gradient background -->
+<div class="content-background">
+
+  <!-- About -->
+  <section class="container py-5 fade-in" id="about">
+    <h2><i class="bi bi-person-fill"></i> About Me</h2>
+    <p>I am a passionate Computer Science student with a keen interest in full stack web development and AI/ML. I enjoy creating clean, responsive websites and continually improving my coding skills.</p>
+  </section>
+
+  <!-- Education -->
+  <section class="bg-light py-5 fade-in" id="education">
+    <div class="container">
+      <h2><i class="bi bi-mortarboard-fill"></i> Education</h2>
+      <p><strong>Bachelor of Technology in Computer Science and Engineering (2020-2024)</strong><br>
+      Srinivasa Ramanujan Institute of Technology<br>
+      CGPA: 8.44</p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="container py-5 fade-in" id="projects">
+    <h2 class="text-center"><i class="bi bi-lightbulb"></i> Projects</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <div class="card mb-4 animate__animated animate__zoomIn">
+          <div class="card-body">
+            <h5 class="card-title">Nutrient Deficiency in Paddy Crops</h5>
+            <p class="card-text">Used CNN and MobileNet to detect nutrient deficiencies with 98% accuracy.<br><strong>Tech:</strong> Python, PyTorch, CNN, MobileNet</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card mb-4 animate__animated animate__zoomIn">
+          <div class="card-body">
+            <h5 class="card-title">Bootstrap Portfolio</h5>
+            <p class="card-text">Responsive portfolio built with Bootstrap 5, HTML5, CSS3, and jQuery.<br><strong>Tech:</strong> HTML5, CSS3, Bootstrap 5, jQuery</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card mb-4 animate__animated animate__zoomIn">
+          <div class="card-body">
+            <h5 class="card-title">GUI Calendar</h5>
+            <p class="card-text">Calendar app with graphical UI using Tkinter.<br><strong>Tech:</strong> Python, Tkinter</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+<section class="bg-light py-5 fade-in" id="experience">
+  <div class="container">
+    <h2><i class="bi bi-briefcase-fill"></i> Experience</h2>
+
+    <p>
+      <strong>Junior Software Engineer (Backend) (Nov 2025 - Present)</strong><br>
+      EPTPravahaa Edu Tech Solutions Private Limited<br>
+      – Developed and maintained <strong>Rudra Ride – Ride Booking Platform</strong> backend using Django REST Framework.<br>
+      – Built REST APIs for authentication, user management, and ride-booking workflows.<br>
+      – Implemented JWT authentication, OTP verification, serializer validation, and custom user model handling.<br>
+      – Improved backend reliability through transaction handling, exception handling, and database validations.
+    </p>
+
+    <p>
+      <strong>Backend Developer Intern (July 2025 - Oct 2025)</strong><br>
+      Deccan India Software Technologies<br>
+      – Worked on <strong>EduPravahaa Educational App</strong> backend development using Django and Django REST Framework.<br>
+      – Developed and managed admin panel APIs for student and teacher modules.<br>
+      – Designed RESTful APIs ensuring smooth frontend-backend communication and data handling.<br>
+      – Used PostgreSQL, Postman, Git, and Django ORM for API development and testing.
+    </p>
+
+    <p>
+      <strong>Python Virtual Internship (Jan - Apr 2024)</strong><br>
+      Blend Vidya Online<br>
+      – Learned core Python concepts including control flow, data structures, and OOP.<br>
+      – Built a command-line/GUI Library Management System using Python and Tkinter.<br>
+      – Gained hands-on experience in Python application development.
+    </p>
+
+  </div>
+<!-- Skills -->
+<section class="container py-5 fade-in" id="skills">
+  <h2><i class="bi bi-tools"></i> Skills</h2>
+
+  <ul>
+    <li><strong>Languages:</strong> Python, SQL, JSON</li>
+
+    <li><strong>Backend Frameworks:</strong> Django, Django REST Framework (DRF), Django ORM, Django Channels</li>
+
+    <li><strong>Databases:</strong> PostgreSQL, MySQL, Redis, Database Migrations</li>
+
+    <li><strong>API & Authentication:</strong> REST APIs, JWT Authentication, OTP Authentication, Serializer Validation, Custom User Models, CORS</li>
+
+    <li><strong>Backend Concepts:</strong> Data Validation, Exception Handling, Transaction Management, Database Constraints, Error Handling</li>
+
+    <li><strong>Tools:</strong> Postman, Git, GitHub, VS Code, Uvicorn</li>
+
+    <li><strong>Testing:</strong> Django TestCase, Unit Testing, API Testing, Debugging</li>
+
+    <li><strong>Soft Skills:</strong> Problem Solving, Self-learning, Adaptability, Team Collaboration</li>
+  </ul>
+
+</section>
+
+  <!-- Certifications -->
+  <section class="bg-light py-5 fade-in" id="certifications">
+    <div class="container">
+      <h2><i class="bi bi-award-fill"></i> Certifications</h2>
+      <ul>
+        <li>Python Programming – Talent Battle</li>
+        <li>Python Full Stack – Palle Technology</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="container py-5 fade-in" id="contact">
+    <h2><i class="bi bi-envelope-fill"></i> Contact</h2>
+    <p>Email: <a href="mailto:mahendrakargnapikabai306@gmail.com">mahendrakargnapikabai306@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/204G1A0533" target="_blank">github.com/204G1A0533</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/gnapika-bai-mahendrakar-1bb473232" target="_blank">linkedin.com/in/gnapika</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Gnapika Bai Mahendrakar. All rights reserved.</p>
+  </footer>
+</div>
+
+<!-- Bootstrap & jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  $(window).on('scroll', function() {
+    $('.fade-in').each(function() {
+      if ($(this).offset().top < $(window).scrollTop() + $(window).height() - 100) {
+        $(this).addClass('show');
+      }
+    });
+    $('#scrollBtn').toggle($(this).scrollTop() > 300);
+  });
+
+  function scrollToTop() {
+    $('html, body').animate({ scrollTop: 0 }, 600);
+  }
+</script>
+
+</body>
+</html>
